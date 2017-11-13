@@ -1,5 +1,5 @@
 # Overview 
-***
+
 ### Quick Start 
 ### Azure Virtual Networks 
 ### Azure Compute 
