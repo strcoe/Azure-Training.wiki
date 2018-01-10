@@ -16,9 +16,15 @@
 3. Configure shared storage. 
 4. Configure geo-replication.
 5. Implement ARM VMs with Standard and Premium Storage.
-6. Implement Azure Disk Encryption for Windows and Linux ARM VMs
+6. Implement Azure Disk Encryption for Windows and Linux ARM VMs.
 ### Monitor ARM VMs 
+1. Configure ARM VM monitoring.
+2. Configure alerts.
+3. Configure diagnostic and monitoring storage location.
 ### Manage ARM VM availability 
+1. Configure multiple ARM VMs in an availability set for redundancy.
+2. Configure each application tier into separate availability sets.
+3. Combine the Load Balancer with availability sets.
 ### Azure Storage 
 ### Implement Azure storage tables and queues 
 ### Manage access and monitor storage 
