@@ -1,8 +1,6 @@
 ![](http://nbtinc.co.uk/wp-content/uploads/2016/01/Page-Banner-Headers_Azure.jpg)
 
 # Overview 
-
-### Welcome 
 ### Azure Virtual Machine (IaaS) 
 ### Perform configuration management 
 ### Configure ARM VM networking 
