@@ -5,6 +5,7 @@
 ### Perform configuration management 
 1. Automate configuration management by using PowerShell Desired State Configuration (DSC) or VM Agent (custom script extensions).
 2. Enable remote debugging.
+3. Implement VM template variables to configure VMs.
 ### Configure ARM VM networking 
 ### Scale ARM VMs
 1. Scale up and scale down VM sizes.
@@ -21,6 +22,11 @@
 1. Configure ARM VM monitoring.
 2. Configure alerts.
 3. Configure diagnostic and monitoring storage location.
+4. Enable Application Insights at runtime.
+5. Monitor VM workloads by using Azure Application Insights. 
+6. Monitor VMs using Azure Log Analytics and OMS.
+7. Monitor Linux and Windows VMs by using Azure Diagnostics Extension. 
+8. Monitor VMs by using Azure Monitor.
 ### Manage ARM VM availability 
 1. Configure multiple ARM VMs in an availability set for redundancy.
 2. Configure each application tier into separate availability sets.
@@ -44,13 +50,34 @@
 7.  Manage limits and resource governor. 
 8. Implement Azure SQL Data Sync. 
 9. Implement graph database functionality in Azure SQL.
-### Implement Azure DocumentDB
+10. Design multi-tenant applications. 
+11. Secure and encrypt data. 
+12. Manage data integrity. 
+13. Enable metrics and diagnostics logs for monitoring. 
+14. Use adaptive query processing to improve query performance. 
+15. Implement sharding and elastic tools.
+16. Implement SQL Server Stretch Database.
+### Implement Azure Cosmos DB
+1. Choose a Cosmos DB API surface.
+2. Create Cosmos DB API databases and collections.
+3. Query documents.
+4. Run Cosmos DB queries. 
+5. Create Graph API databases. 
+6. Execute GraphDB queries.
+7. Implement MongoDB database. 
+8. Manage scaling of Cosmos DB, including managing partitioning, consistency, and RU/m. 
+9. Manage multiple regions. 
+10. Implement stored procedures.
+11. Implement JavaScript within Cosmos DB.
+12. Access Cosmos DB from REST interface. 
+13. Manage Cosmos DB security. 
 ### Implement Redis caching 
 1. Choose a cache tier.
 2. Implement data persistence. 
 3. Implement security and network isolation.
 4. Tune cluster performance. 
 5. Integrate Redis caching with ASP.NET session and cache providers.
+6. Implement Redis data types and operations.
 ### Implement Azure Search 
 1. Create a service index.
 2. Add data.
