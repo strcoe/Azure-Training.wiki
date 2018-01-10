@@ -3,6 +3,8 @@
 # Overview 
 ### Azure Virtual Machine (IaaS) 
 ### Perform configuration management 
+1. Automate configuration management by using PowerShell Desired State Configuration (DSC) or VM Agent (custom script extensions).
+2. Enable remote debugging.
 ### Configure ARM VM networking 
 ### Scale ARM VMs
 ### Design and implement ARM VM storage 
