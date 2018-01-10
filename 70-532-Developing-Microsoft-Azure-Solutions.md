@@ -28,10 +28,34 @@
 ### Azure Storage 
 ### Implement Azure storage tables and queues 
 ### Manage access and monitor storage 
+1. Generate shared access signatures, including client renewal and data validation.
+2. Create stored access policies.
+3. Regenerate storage account keys.
+4. Configure and use Cross-Origin Resource Sharing (CORS).
+5. Set retention policies and logging levels.
+6. Analyse logs.
 ### Implement Azure SQL Databases 
+1. Choose the appropriate database tier and performance level.
+2. Configure and perform point in time recovery.
+3. Enable geo-replication.
+4. Import and export data and schema.
+5. Scale Azure SQL databases.
+6. Manage elastic pools, including DTU's and eDTUs.
+7.  Manage limits and resource governor. 
+8. Implement Azure SQL Data Sync. 
+9. Implement graph database functionality in Azure SQL.
 ### Implement Azure DocumentDB
 ### Implement Redis caching 
+1. Choose a cache tier.
+2. Implement data persistence. 
+3. Implement security and network isolation.
+4. Tune cluster performance. 
+5. Integrate Redis caching with ASP.NET session and cache providers.
 ### Implement Azure Search 
+1. Create a service index.
+2. Add data.
+3. Search an index.
+4. Handle search results.
 ### Integrate an app with Azure Active Directory (AAD)
 ### Design and implement a communication strategy 
 ### Design and implement a messaging strategy 
