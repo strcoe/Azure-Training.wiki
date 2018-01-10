@@ -1,6 +1,4 @@
-![](https://azurecomcdn.azureedge.net/cvt-4ba1ac63410bb2bbe9f1c2a7bedc57894bbe9754309d9d380deedcdf7850047e/images/shared/social/azure-icon-250x250.png)
-
-***
+![](http://nbtinc.co.uk/wp-content/uploads/2016/01/Page-Banner-Headers_Azure.jpg)
 
 # Overview 
 
