@@ -7,7 +7,16 @@
 2. Enable remote debugging.
 ### Configure ARM VM networking 
 ### Scale ARM VMs
+1. Scale up and scale down VM sizes.
+2. Deploy ARM VM Scale Sets (VMSS).
+3. Configure ARM VMSS auto-scale.
 ### Design and implement ARM VM storage 
+1. Configure disk caching.
+2. Plan for storage capacity.
+3. Configure shared storage. 
+4. Configure geo-replication.
+5. Implement ARM VMs with Standard and Premium Storage.
+6. Implement Azure Disk Encryption for Windows and Linux ARM VMs
 ### Monitor ARM VMs 
 ### Manage ARM VM availability 
 ### Azure Storage 
