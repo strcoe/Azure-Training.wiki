@@ -86,6 +86,13 @@
 ### Integrate an app with Azure Active Directory (AAD)
 1. Develop apps that use WS-federation, OAuth, and SAML-P endpoints.
 2. Query the directory by using Microsoft Graph API, MFA and MFA API.
+### Manage secrets using Azure Key Vault
+1. Configure Azure Key Vault.
+2. Manage access, including tenants.
+3. Implement HSM protected keys.
+4. Manage service limits. 
+5. Implement logging.
+6. Implement key rotation.
 ### Design and implement a communication strategy 
 ### Design and implement a messaging strategy 
 1. Develop and scale messaging solutions using service bus queues, topics, relays, event hubs, and notification hubs.
