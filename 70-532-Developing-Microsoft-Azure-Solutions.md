@@ -84,9 +84,16 @@
 3. Search an index.
 4. Handle search results.
 ### Integrate an app with Azure Active Directory (AAD)
+1. Develop apps that use WS-federation, OAuth, and SAML-P endpoints.
+2. Query the directory by using Microsoft Graph API, MFA and MFA API.
 ### Design and implement a communication strategy 
 ### Design and implement a messaging strategy 
+1. Develop and scale messaging solutions using service bus queues, topics, relays, event hubs, and notification hubs.
+2. Monitor service bus queues, topics, relays, event hubs and notification hubs.
+3. Determine when to use Event Hubs, Service Bus, IoT Hub, Stream Analytics, and Notification Hubs.
 ### Develop apps that use AAD B2C and AAD B2B
+1. Design and implement .NET MVC, Web API, and Windows Desktop apps that leverage social identity provider authentication, including Microsoft account, Facebook, Google+, Amazon, and LinkedIn.
+2. Leverage Azure AD B2B to design and implement applications that support partner-managed identities, enforce multi-factor authentication.
 ### Design Azure App Service Web Apps 
 ### Implement Azure Functions 
 ### Implement API Management 
