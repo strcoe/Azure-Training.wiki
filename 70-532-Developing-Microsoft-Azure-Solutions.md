@@ -7,6 +7,9 @@
 2. Enable remote debugging.
 3. Implement VM template variables to configure VMs.
 ### Configure ARM VM networking 
+1. VM availability sets. 
+2. Use external and internal load balancing. 
+3. Use application gateway. 
 ### Scale ARM VMs
 1. Scale up and scale down VM sizes.
 2. Deploy ARM VM Scale Sets (VMSS).
@@ -32,6 +35,16 @@
 2. Configure each application tier into separate availability sets.
 3. Combine the Load Balancer with availability sets.
 ### Azure Storage 
+1. Creating a Storage Account.
+2. Connect to a Storage Account Programmatically. 
+3. Upload a Blob.
+4. Set Container Properties and Meta Data.
+5. Access Blobs Securely. 
+6. Copy Blobs Asynchronously Between Containers. 
+7. Put a CDN in Front of a Storage Account.
+8. Add Directories and Subdirectories to Blob Containers. 
+9. Use Custom Domain Names with Storage Accounts. 
+10. Scale a Blob Container.
 ### Implement Azure storage tables and queues 
 ### Manage access and monitor storage 
 1. Generate shared access signatures, including client renewal and data validation.
