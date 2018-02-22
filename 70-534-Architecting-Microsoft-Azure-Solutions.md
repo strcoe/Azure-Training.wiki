@@ -1,3 +1,5 @@
+![](http://nbtinc.co.uk/wp-content/uploads/2016/01/Page-Banner-Headers_Azure.jpg)
+
 # Overview 
 
 ## Design Azure Resource Manager (ARM) networking (5 - 10%)
