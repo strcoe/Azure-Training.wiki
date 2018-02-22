@@ -5,7 +5,7 @@
 ## Design Compute Infrastructure                 ( 20 - 25% )
 <details>
   <summary>Design solutions using virtual machines</summary>
-**Design VM deployments by leveraging availability sets**
+* Design VM deployments by leveraging availability sets
 </details>
 
 ## Design Data Implementation                    ( 15 - 20% )
