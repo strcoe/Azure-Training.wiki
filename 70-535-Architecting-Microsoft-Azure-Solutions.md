@@ -4,10 +4,8 @@
 
 ## Design Compute Infrastructure                 ( 20 - 25% )
 <details>
-  <summary>Your header here! (Click to expand)</summary>
-  Your content here...
-  > markup like blockquote's should even work on github!
-  more content here...
+  <summary>Design solutions using virtual machines</summary>
+**Design VM deployments by leveraging availability sets**
 </details>
 
 ## Design Data Implementation                    ( 15 - 20% )
