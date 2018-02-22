@@ -17,7 +17,16 @@
 </ol>
 </details>
 
-<details><summary>Design solutions for serverless computing</summary></details>
+<details>
+<summary>Design solutions for serverless computing</summary>
+<ol>
+<li>Use Azure Functions to implement event-driven actions</li>
+<li>Design for server less computing using Azure Container Instances</li>
+<li>Design application solutions by using Azure Logic Apps</li>
+<li>Azure Functions</li>
+<li>Determine when to use API management service</li>
+</ol>
+</details>
 <details><summary>Design microservices-based solutions</summary></details>
 <details><summary>Design web applications</summary></details>
 <details><summary>Create compute-intensive application</summary></details>
