@@ -15,12 +15,12 @@
 <li>Define a migration strategy from cloud services</li>
 <li>Recommend use of Azure Backup and Azure Site Recovery</li>
 </ol>
-
-<summary>Design solutions for serverless computing</summary>
-<summary>Design microservices-based solutions  </summary>
-<summary>Design web applications</summary>
-<summary>Create compute-intensive application</summary>
 </details>
+
+<details><summary>Design solutions for serverless computing</summary></details>
+<details><summary>Design microservices-based solutions</summary></details>
+<details><summary>Design web applications</summary></details>
+<details><summary>Create compute-intensive application</summary></details>
 
 ## Design Data Implementation                    ( 15 - 20% )
 ## Design Networking Implementation              ( 15 - 20% )
