@@ -7,6 +7,13 @@
 <summary>Design solutions using virtual machines</summary>
 <ol>
 <li>Design VM deployments by leveraging availability sets</li>
+<li>Fault domains</li>
+<li>Update domains in Azure</li>
+<li>Use web app for containers</li>
+<li>Design VM Scale Sets</li>
+<li>Design for compute-intensive tasks using Azure Batch</li>
+<li>Define a migration strategy from cloud services</li>
+<li>Recommend use of Azure Backup and Azure Site Recovery</li>
 </ol>
 </details>
 
