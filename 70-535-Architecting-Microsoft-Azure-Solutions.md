@@ -17,17 +17,12 @@
 </ol>
 </details>
 
-<details><summary>Design solutions for serverless computing</summary></details>
-<details><summary>Design microservices-based solutions</summary></details>
-<details><summary>Design web applications</summary></details>
-<details><summary>Create compute-intensive application</summary></details>
-
 ## Design Data Implementation                    ( 15 - 20% )
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
+<details><summary>Design for Azure Storage solutions</summary></details>
+<details><summary>Design for Azure Data Services</summary></details>
+<details><summary>Design for relational database storage</summary></details>
+<details><summary>Design for NoSQL storage</summary></details>
+<details><summary>Design for CosmosDB storage</summary></details>
 
 ## Design Networking Implementation              ( 15 - 20% )
 <details><summary></summary></details>
