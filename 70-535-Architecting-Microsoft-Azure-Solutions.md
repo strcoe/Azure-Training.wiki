@@ -25,25 +25,25 @@
 <details><summary>Design for CosmosDB storage</summary></details>
 
 ## Design Networking Implementation              ( 15 - 20% )
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
+<details><summary>Design Azure virtual networks</summary></details>
+<details><summary>Design external connectivity for Azure Virtual Networks</summary></details>
+<details><summary>Design security strategies</summary></details>
+<details><summary>Design connectivity for hybrid applications</summary></details>
 
 ## Design Security and Identity Solutions        ( 20 - 25% )
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
+<details><summary>Design an identity solution</summary></details>
+<details><summary>Secure resources by using identity providers</summary></details>
+<details><summary>Design a data security solution</summary></details>
+<details><summary>Design a mechanism of governance and policies for administering Azure resources</summary></details>
+<details><summary>Manage security risks by using an appropriate security solution</summary></details>
 
 ## Design Solutions by using Platform Services   ( 10 - 15% )
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
+<details><summary>Design for Artificial Intelligence Services</summary></details>
+<details><summary>Design for IoT</summary></details>
+<details><summary>Design messaging solution architectures</summary></details>
+<details><summary>Design for media service solutions</summary></details>
 
 ## Design for Operations                         ( 10 - 15% )  
-<details><summary></summary></details>
-<details><summary></summary></details>
-<details><summary></summary></details>
+<details><summary>Design an application monitoring and alerting strategy</summary></details>
+<details><summary>Design a platform monitoring and alerting strategy</summary></details>
+<details><summary>Design an operations automation strategy</summary></details>
