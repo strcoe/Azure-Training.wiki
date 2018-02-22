@@ -3,7 +3,12 @@
 # Overview - 2017 (last updated)
 
 ## Design Compute Infrastructure                 ( 20 - 25% )
-`Design solutions using virtual machines`
+<details>
+  <summary>Your header here! (Click to expand)</summary>
+  Your content here...
+  > markup like blockquote's should even work on github!
+  more content here...
+</details>
 
 ## Design Data Implementation                    ( 15 - 20% )
 ## Design Networking Implementation              ( 15 - 20% )
