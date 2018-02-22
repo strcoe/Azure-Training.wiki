@@ -23,7 +23,32 @@
 <details><summary>Create compute-intensive application</summary></details>
 
 ## Design Data Implementation                    ( 15 - 20% )
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+
 ## Design Networking Implementation              ( 15 - 20% )
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+
 ## Design Security and Identity Solutions        ( 20 - 25% )
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+
 ## Design Solutions by using Platform Services   ( 10 - 15% )
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
+
 ## Design for Operations                         ( 10 - 15% )  
+<details><summary></summary></details>
+<details><summary></summary></details>
+<details><summary></summary></details>
