@@ -27,7 +27,19 @@
 <li>Determine when to use API management service</li>
 </ol>
 </details>
-<details><summary>Design microservices-based solutions</summary></details>
+<details><summary>Design microservices-based solutions</summary>
+<ol>
+<li>Determine when a container-based solution is appropriate</li>
+<li>Determine when container-orchestration is appropriate</li>
+<li>Determine when Azure Service Fabric (ASF) is appropriate</li>
+<li>Determine when Azure Functions is appropriate</li>
+<li>Determine when to use API management service</li>
+<li>Determine when Web API is appropriate</li>
+<li>Determine which platform is appropriate for container orchestration</li>
+<li>Consider migrating existing assets versus cloud native deployment</li>
+<li>Design lifecycle management strategies</li>
+</ol>
+</details>
 <details><summary>Design web applications</summary></details>
 <details><summary>Create compute-intensive application</summary></details>
 
