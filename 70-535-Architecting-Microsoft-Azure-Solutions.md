@@ -49,12 +49,22 @@
 <li>Design for high availability using Azure Web Apps in multiple regions</li>
 <li>Determine which App service plan to use</li>
 <li>Design Web Apps for business continuity</li>
-<li></li>
-<li></li>
-
+<li>Determine when to use Azure App Service Environment (ASE)</li>
+<li>Design for API apps</li>
+<li>Determine when to use API management service</li>
+<li>Determine when to use Web Apps on Linux</li>
+<li>Determine when to use a CDN</li>
+<li>Determine when to use a cache, including Azure Redis cache</li>
 </ol>
 </details>
-<details><summary>Create compute-intensive application</summary></details>
+<details><summary>Create compute-intensive application</summary>
+<ol>
+<li>Design high-performance computing (HPC) and other compute-intensive applications using Azure Services</li>
+<li>Determine when to use Azure Batch</li>
+<li>Design stateless components to accommodate scale</li>
+<li>Design lifecycle strategy for Azure Batch</li>
+</ol>
+</details>
 
 ## Design Data Implementation                    ( 15 - 20% )
 <details><summary>Design for Azure Storage solutions</summary></details>
