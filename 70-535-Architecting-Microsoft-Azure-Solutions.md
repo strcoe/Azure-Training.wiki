@@ -40,7 +40,20 @@
 <li>Design lifecycle management strategies</li>
 </ol>
 </details>
-<details><summary>Design web applications</summary></details>
+<details><summary>Design web applications</summary>
+<ol>
+<li>Design Azure App Service Web Apps</li>
+<li>Design custom web API</li>
+<li>Secure Web API</li>
+<li>Design Web Apps for scalability and performance</li>
+<li>Design for high availability using Azure Web Apps in multiple regions</li>
+<li>Determine which App service plan to use</li>
+<li>Design Web Apps for business continuity</li>
+<li></li>
+<li></li>
+
+</ol>
+</details>
 <details><summary>Create compute-intensive application</summary></details>
 
 ## Design Data Implementation                    ( 15 - 20% )
