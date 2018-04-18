@@ -67,11 +67,36 @@
 </details>
 
 ## Design Data Implementation                    ( 15 - 20% )
-<details><summary>Design for Azure Storage solutions</summary></details>
-<details><summary>Design for Azure Data Services</summary></details>
-<details><summary>Design for relational database storage</summary></details>
-<details><summary>Design for NoSQL storage</summary></details>
-<details><summary>Design for CosmosDB storage</summary></details>
+<details><summary>Design for Azure Storage solutions</summary>
+<ol>
+<li>Determine when to use Azure Blob Storage, blob tiers, Azure Files, disks, and StorSimple</li>
+</ol>
+</details>
+<details><summary>Design for Azure Data Services</summary>
+<ol>
+<li>Determine when to use Data Catalog, Azure Data Factory, SQL Data Warehouse, Azure Data Lake Analytics, Azure Analysis Services, and Azure HDInsight</li>
+</ol>
+</details>
+<details><summary>Design for relational database storage</summary>
+<ol>
+<li>Determine when to use Azure SQL Database and SQL Server Stretch Database</li>
+<li>Design for scalability and features</li>
+<li>Determine when to use Azure Database for MySQL and Azure Database for PostgreSQL</li>
+<li>Design for HA/DR, geo-replication</li>
+<li>Design a backup and recovery strategy</li>
+</ol>
+</details>
+<details><summary>Design for NoSQL storage</summary>
+<ol>
+<li>Determine when to use Azure Redis Cache, Azure Table Storage, Azure Data Lake, Azure Search, Time Series Insights</li>
+</ol>
+</details>
+<details><summary>Design for CosmosDB storage</summary>
+<ol>
+<li>Determine when to use MongoDB API, DocumentDB API, Graph API, Azure Tables API</li>
+<li>Design for cost, performance, data consistency, availability, and business continuity</li>
+</ol>
+</details>
 
 ## Design Networking Implementation              ( 15 - 20% )
 <details><summary>Design Azure virtual networks</summary></details>
