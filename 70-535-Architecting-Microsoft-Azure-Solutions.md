@@ -99,10 +99,36 @@
 </details>
 
 ## Design Networking Implementation              ( 15 - 20% )
-<details><summary>Design Azure virtual networks</summary></details>
-<details><summary>Design external connectivity for Azure Virtual Networks</summary></details>
-<details><summary>Design security strategies</summary></details>
-<details><summary>Design connectivity for hybrid applications</summary></details>
+<details><summary>Design Azure virtual networks</summary>
+<ol>
+<li>Design solutions that use Azure networking services</li>
+<li>Design for load balancing using Azure Load Balancer and Azure Traffic Manager</li>
+<li>Define DNS, DHCP, and IP strategies</li>
+<li>Determine when to use Azure Application Gateway</li>
+<li>Determine when to use multi-node application gateways, Traffic Manager and load balancers</li>
+</ol>
+</details>
+<details><summary>Design external connectivity for Azure Virtual Networks</summary>
+<ol>
+<li>Determine when to use Azure VPN, ExpressRoute and Virtual Network Peering architecture and design</li>
+<li>Determine when to use User Defined Routes (UDRs)</li>
+<li>Determine when to use VPN gateway site-to-site failover for ExpressRoute</li>
+</ol>
+</details>
+<details><summary>Design security strategies</summary>
+<ol>
+<li>Determine when to use network virtual appliances</li>
+<li>Design a perimeter network (DMZ)</li>
+<li>Determine when to use a Web Application Firewall (WAF), Network Security Group (NSG), and virtual network service tunneling</li>
+</ol>
+</details>
+<details><summary>Design connectivity for hybrid applications</summary>
+<ol>
+<li>Design connectivity to on-premises data from Azure applications using Azure Relay Service, Azure Data Management Gateway for Data Factory, Azure On-Premises Data Gateway, Hybrid Connections, or Azure Web App’s virtual private network (VPN) capability</li>
+<li>Identify constraints for connectivity with VPN</li>
+<li>Identify options for joining VMs to domains</li>
+</ol>
+</details>
 
 ## Design Security and Identity Solutions        ( 20 - 25% )
 <details><summary>Design an identity solution</summary></details>
