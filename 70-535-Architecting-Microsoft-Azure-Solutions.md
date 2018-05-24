@@ -158,8 +158,24 @@
 <li>Design solutions that use Azure AD Managed Service Identity</li>
 </ol>
 </details>
-<details><summary>Design a mechanism of governance and policies for administering Azure resources</summary></details>
-<details><summary>Manage security risks by using an appropriate security solution</summary></details>
+<details><summary>Design a mechanism of governance and policies for administering Azure resources</summary>
+<ol>
+<li>Determine when to use Azure RBAC standard roles and custom roles</li>
+<li>Define an Azure RBAC strategy</li>
+<li>Determine when to use Azure resource policies</li>
+<li>Determine when to use Azure AD Privileged Identity Management</li>
+<li>Design solutions that use Azure AD Managed Service Identity</li>
+<li>Determine when to use HSM-backed keys</li>
+</ol>
+</details>
+<details><summary>Manage security risks by using an appropriate security solution</summary>
+<ol>
+<li>Identify, assess, and mitigate security risks by using Azure Security Center, Operations Management Suite Security and Audit solutions, and other services</li>
+<li>Determine when to use Azure AD Identity Protection</li>
+<li>Determine when to use Advanced Threat Detection</li>
+<li>Determine an appropriate endpoint protection strategy</li>
+</ol>
+</details>
 
 ## Design Solutions by using Platform Services   ( 10 - 15% )
 <details><summary>Design for Artificial Intelligence Services</summary></details>
