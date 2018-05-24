@@ -141,8 +141,23 @@
 <li>Design security for Mobile Apps using AAD</li>
 </ol>
 </details>
-<details><summary>Secure resources by using identity providers</summary></details>
-<details><summary>Design a data security solution</summary></details>
+<details><summary>Secure resources by using identity providers</summary>
+<ol>
+<li>Design solutions that use external or consumer identity providers such as Microsoft account, Facebook, Google, and Yahoo</li>
+<li>Determine when to use Azure AD B2C and Azure AD B2B</li>
+<li>Design mobile apps using AAD B2C or AAD B2B</li>
+</ol>
+</details>
+<details><summary>Design a data security solution</summary>
+<ol>
+<li>Design data security solutions for Azure services</li>
+<li>Determine when to use Azure Storage encryption, Azure Disk Encryption, Azure SQL Database security capabilities, and Azure Key Vault</li>
+<li>Design for protecting secrets in ARM templates using Azure Key Vault</li>
+<li>Design for protecting application secrets using Azure Key Vault</li>
+<li>Design a solution for managing certificates using Azure Key Vault</li>
+<li>Design solutions that use Azure AD Managed Service Identity</li>
+</ol>
+</details>
 <details><summary>Design a mechanism of governance and policies for administering Azure resources</summary></details>
 <details><summary>Manage security risks by using an appropriate security solution</summary></details>
 
