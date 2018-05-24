@@ -131,7 +131,16 @@
 </details>
 
 ## Design Security and Identity Solutions        ( 20 - 25% )
-<details><summary>Design an identity solution</summary></details>
+<details><summary>Design an identity solution</summary>
+<ol>
+<li>DesignAD Connect synchronization</li>
+<li>Design federated identities using Active Directory Federation Services (AD FS)</li>
+<li>Design solutions for Multi-Factor Authentication (MFA)</li>
+<li>Design an architecture using Active Directory on-premises and Azure Active Directory (AAD)</li>
+<li>Determine when to use Azure AD Domain Services</li>
+<li>Design security for Mobile Apps using AAD</li>
+</ol>
+</details>
 <details><summary>Secure resources by using identity providers</summary></details>
 <details><summary>Design a data security solution</summary></details>
 <details><summary>Design a mechanism of governance and policies for administering Azure resources</summary></details>
