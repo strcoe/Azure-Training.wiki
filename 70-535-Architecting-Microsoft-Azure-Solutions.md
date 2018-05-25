@@ -178,12 +178,54 @@
 </details>
 
 ## Design Solutions by using Platform Services   ( 10 - 15% )
-<details><summary>Design for Artificial Intelligence Services</summary></details>
-<details><summary>Design for IoT</summary></details>
-<details><summary>Design messaging solution architectures</summary></details>
-<details><summary>Design for media service solutions</summary></details>
+<details><summary>Design for Artificial Intelligence Services</summary>
+<ol>
+<li>Determine when to use the appropriate Cognitive Services, Azure Bot Service, Azure Machine Learning, and other categories that fall under cognitive AI</li>
+</ol>
+</details>
+<details><summary>Design for IoT</summary>
+<ol>
+<li>Determine when to use Azure Stream Analytics, Azure IoT Hubs, Azure Event Hubs, real-time analytics, Azure Time Series Insights, Azure IoT Edge, Azure Notification Hubs, Event Grid, and other services that fall under IoT</li>
+</ol>
+</details>
+<details><summary>Design messaging solution architectures</summary>
+<ol>
+<li>Design a messaging architecture</li>
+<li>Determine when to use Azure Storage Queues, Azure Service Bus, Azure Event Hubs, Azure Event Grid, Azure Relay, Azure Functions, and Azure Logic Apps</li>
+<li>Design a push notification strategy for Mobile Apps</li>
+<li>Design for performance and scale</li>
+</ol>
+</details>
+<details><summary>Design for media service solutions</summary>
+<ol>
+<li>Define solutions using Azure Media Services, video indexer, video API, computer vision API, preview, and other media related services</li>
+<li>Design solutions that use file-based encoding or Azure Media Analytics</li>
+</ol>
+</details>
 
 ## Design for Operations                         ( 10 - 15% )  
-<details><summary>Design an application monitoring and alerting strategy</summary></details>
-<details><summary>Design a platform monitoring and alerting strategy</summary></details>
-<details><summary>Design an operations automation strategy</summary></details>
+<details><summary>Design an application monitoring and alerting strategy</summary>
+<ol>
+<li>Determine the appropriate Microsoft products and services for monitoring applications on Azure</li>
+<li>Define solutions for analyzing logs and enabling alerts using Azure Log Analytics</li>
+<li>Define solutions for analyzing performance metrics and enabling alerts using Azure Monitor</li>
+<li>Define a solution for monitoring applications and enabling alerts using Application Insights</li>
+</ol>
+</details>
+<details><summary>Design a platform monitoring and alerting strategy</summary>
+<ol>
+<li>Determine the appropriate Microsoft products and services for monitoring Azure platform solutions</li>
+<li>Define a monitoring solution using Azure Health, Azure Advisor, and Activity Log</li>
+<li>Define a monitoring solution for Azure Networks using Log Analytics and Network Watcher service</li>
+<li>Monitor security with Azure Security Center</li>
+<li>Design a Transmission Control Protocol (TCP) connections</li>
+</ol>
+</details>
+<details><summary>Design an operations automation strategy</summary>
+<ol>
+<li>Determine when to use Azure Automation, Chef, Puppet, PowerShell, Azure Automation (DSC), Event Grid, and Azure Logic Apps</li>
+<li>Define a strategy for auto-scaling</li>
+<li>Define a strategy for enabling periodic processes and tasks</li>
+<li>Define an update management strategy</li>
+</ol>
+</details>
