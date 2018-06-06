@@ -104,3 +104,27 @@ ANS: 3
 Explanation: 
 Running through millions of protein and nucleotide sequences looking for a pattern seems to be the ideal scenario for using Azure Batch, which is a tool for creating defining each as a task, and having thousands or tens of thousands of computing resources to perform the work. 
  
+Question 8: 
+What is the primary concern you should have when designing a background job that is expected to take more than 100 hours to complete? 
+
+1. Cost
+2. Scalability 
+3. Resiliency 
+4. Security 
+5. Performance 
+
+ANS: 3 
+
+Explanation: 
+Resiliency. Long-running applications have an increased chance of needing to be able to recover from unexpected failures without needing to start over. You should design your application, if possible, to operate in a way where it occasionally saves important state information so that it can recover where it left off. The nature of Microsoft Azure (and all cloud platforms) is that sometimes you cannot control when updates happen, or unexpected downtimes.
+
+Question 9: 
+TRUE or FALSE: you can Azure API Management as a front-end management portal for API apps, even if those API apps are hosted outside of Azure - on your own on premises or even within Amazon AWS. 
+
+1. True
+2. False
+
+ANS: 1 
+
+Explanation: 
+True. You can use API Management to act as a portal for any HTTP endpoint you give it.
