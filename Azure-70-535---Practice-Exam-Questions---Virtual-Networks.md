@@ -61,3 +61,56 @@ ANS: 3
 
 Explanation: 
 ExpressRoute offers up to 10 Gbps bandwidth connection into it's datacenter. Other options travel over the open Iternet at regular speeds.  
+
+Question 6: 
+Are resources in a Network Security Group limited geographically? 
+
+1. Yes, only resources in the same region can be added to an NSG. 
+2. No, any resource can be added to any NSG. 
+3. Yes, only resources in the same country / geo can be added to an NSG. 
+
+ANS: 3
+
+Explanation: 
+NSGs can only be applied to resources within the region it's created. 
+
+Question 7: 
+Which Azure technology is responsible for translating a website or service name (domain name or fully-qualified name) to its IP address?
+
+1. Azure Delegate Service 
+2. Azure Active Directory
+3. Domain Name Service
+4. Azure Service Fabric 
+5. Azure Automation Service
+
+ANS: 3
+
+Explanation: 
+A Domain Name Service (DNS) is responsible for translating a domain name to an IP address.
+
+Question 8: 
+Which Azure technology provides layer-7 load balancing capabilities for applications, and can only handle HTTP/HTTPS requests and not all TCP requests? 
+
+1. Azure Traffic Manager 
+2. All of the above 
+3. Application Gateway 
+4. Azure Load Balancer 
+
+ANS: 3 
+
+Explanation: 
+Azure Application Gateway is a layer-7 load balancer, which is the application level. Azure Load Balancer is layer-4, transport level. Traffic Manager works at the DNS level.
+
+Question 9: 
+Which of the following are recommended options for connecting an Azure network to an on-premises network? 
+
+1. WAN
+2. Point-to-Site VPN (P2S)
+3. Extended LAN 
+4. ExpressRoute 
+5. Site-to-Site VPN (S2S)
+
+ANS: 4 and 5 
+
+Explanation: 
+Point-to-site is only recommended for a development scenario. Site-to-site and ExpressRoute are both production options for connecting to Azure from on premises. WANs are more traditional network technology.
