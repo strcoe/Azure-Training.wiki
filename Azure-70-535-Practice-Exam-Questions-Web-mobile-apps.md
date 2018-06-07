@@ -36,3 +36,43 @@ ANS: 1
 
 Explanation:
 Notification Hubs can be used to send messages tailored to individual users or targeted to mass audience. 
+
+Question 4: 
+What levels of web app pricing tiers provide a Service Level Agreement (SLA) from Microsoft that provides a financial guarantee of 99.95% uptime? 
+
+1. Free
+2. Premium 
+3. Standard 
+4. Shared 
+5. Basic 
+
+ANS: 2, 3 and 5 
+
+Explanation: 
+The 99.95% SLA is available for all tiers except Free and Shared. 
+
+Question 5: 
+Acme Inc has a web app they use to host their web application. One of the problems they have been facing is, when updating the application, users notice a bit of slowness on the web app after the deployment starts, and as the app warms up. It takes a minute or two for the app to return to normal responsiveness. Another problem was that recently an important image file was missed during the deployment, and the web app has a broken image in the header until it could be repackaged and redeployed. What feature of Web Apps allows you to most easily avoid these types of problems. 
+
+1. Deployment Slots 
+2. Application Settings
+3. Continuous Integration with GitHub 
+4. WebJobs 
+5. Monitoring and Diagnostics 
+
+ANS: 1 
+
+Explanation: 
+Deployment Slots allow applications to warm up after deployment, before being swapped in as the main application. They also allow you to do testing and final validation which would allow you to catch obvious cosmetic problems like missing images. 
+
+Question 6: 
+What programming languages are supported by Microsoft Web Apps? 
+
+1. ASP.NET, PHP
+2. ASP.NET, Java
+3. ASP.NET
+4. ASP.NET, PHP, Java, Node.js
+
+ANS: 4
+
+Azure Web Jobs supports ASP.NET PHP, Java, Node.js
