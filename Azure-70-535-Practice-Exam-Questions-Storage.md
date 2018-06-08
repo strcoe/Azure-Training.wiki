@@ -67,3 +67,60 @@ ANS: 2
 
 Explanation: 
 False. Azure Table Storage is for storing large amounts of structured data. It uses a NoSQL datastore which is ideal for storing structured, non-relational data.
+
+Question 5: 
+Acme Inc has many large video files that they would like to store in Azure storage. Every day, they produce several terabytes of video that needs to be uploaded to the cloud for storage and archival purposes. It's been decided that these will be stored as blobs using Azure Blob storage. You need to decide the type of blob to choose when storing these files. Which type do you recommend they choose for these files, and why? 
+
+1. Page blobs, because they are for large binary file types. For instance, Azure Virtual Machines use Page Blobs. 
+
+2. Block blobs, because even though they support smaller maximum file size of 1 TB, you can have many blocks in a single container - up to the maximum storage limit of the account. 
+
+3. Page blobs, because they are best for data that needs to be frequently accessed with reads and writes. Page blobs support up to 4.75 TB for a single file, which is ideal for Acme's video files. 
+
+4. Block blobs are ideal for storing binary or text files, such as video files. A single block blob can contain up to 4.75 TB - 50,000 blocks up to 100MB per block. These are best for files that for not need to be frequently accessed or updated. 
+
+ANS: 4 
+
+Explanation: 
+Block blobs are idea for large binary (or text) file storage that don't need to be frequently read from or accessed to. Page blobs are better for Virtual machine VHD files, but block blobs suit the needs of Acme Inc the best for this situation. Block blobs support up to 50,000 blocks of up to 100MB each, or approximately 4.75 TB.
+
+Question 6: 
+How do you give an application the correct level of access to a storage account without having to embed he security keys to the account in the application itself?
+
+1. Use Role Based Access Control (RBAC)
+2. Create a Shared Access Signature for each application that requires access at the individual container / blob level. 
+3. Azure Active Directory allows settings of permissions at the file / container level. 
+4. Create a Shared Access Signature for each application that requires access at the account level. 
+5. Enable CORS access on the account. 
+
+ANS: 4
+
+Explanation: 
+The Shared Access Signature (SAS) allows you specific and limited access to a storage account without having to hand over the keys to the account. You can only do this at the account level, and not limit access to individual blobs or containers. If you do need to specify access to only certain blobs or containers, you may need a separate account for those. 
+
+Question 7: 
+When using Azure Geo Redundant Storage (GRS), in how many regions around the globe does Azure store you data? 
+
+1. 4
+2. 3
+3. 2
+4. 1
+
+ANS: 2
+
+Explanation: 
+LRS and ZRS storage stores 3 copies of your data in a single region, while GRS and RA-GRS stores 6 copies across two regions.
+
+Question 8:
+Acme Inc is developing a mobile application, and is expecting it to have a large installed base. They are expecting over 1 million mobile installations by the end of the first year. The application needs to store small bits of data in the cloud to store application state and ensure data persistence across re-installs, multiple devices, and multiple users using the same device. What Azure data storage solution is specifically aimed at highly available, low latency access for small bits of data? 
+
+1. DocumentDB 
+2. Azure Queue 
+3. SQL Database 
+4. Table Storage 
+5. Page Blob
+
+ANS: 1
+
+Explanation: 
+DocumentDB is specifically designed as a NoSQL data service that guarantees low-latency and quick response time. Perfect for storing small bits of JSON there.
